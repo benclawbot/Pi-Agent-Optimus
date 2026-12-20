@@ -1,6 +1,6 @@
 # Pi Agent Optimus
 
-![Pi Agent Optimus · Project House](assets/project-house-hero.svg)
+![Pi Agent Optimus · Project House](assets/project-house-hero.webp)
 
 
 Personal configuration for [pi-coding-agent](https://github.com/badlogic/pi-mono/tree/main/packages/coding-agent) (`@earendil-works/pi-coding-agent`, currently 0.80.x). Ships agents, skills, extensions, hooks, MCP servers, behavioral tests, and a `setup.ps1` installer that merges into `~/.pi/agent/` without overwriting user secrets.
